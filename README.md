@@ -41,6 +41,6 @@ bin/test.sh .cache/jb-0.6.0.1-x86_64.tar.xz 0.6.0.1
 
 `DOCKER_RUN_ARGS` passes extra `docker run` arguments to `bin/test.sh` (e.g. `--network=host`).
 
-[^1]: https://github.com/jsonnet-bundler/jsonnet-bundler
+[^1]: <https://github.com/jsonnet-bundler/jsonnet-bundler>
 
-[^2]: https://github.com/containerbase/base
+[^2]: <https://github.com/containerbase/base>
