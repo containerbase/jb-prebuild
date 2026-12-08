@@ -6,6 +6,7 @@ on:
       - main
 
   pull_request:
+  merge_group:
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.event.number || github.ref }}
@@ -38,7 +39,7 @@ jobs:
       - run: pnpm lint:markdown
 
       - name: Install the workflow linters
-        uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
+        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
         with:
           install_args: jactionlint shellcheck zizmor
 
@@ -52,7 +53,7 @@ jobs:
 
       - name: shellcheck
         if: ${{ github.event_name != 'merge_group' }}
-        uses: reviewdog/action-shellcheck@950c9d71535c8c49e5c029c33a438ade63b9009c # v1.35.1
+        uses: reviewdog/action-shellcheck@39385a63cdff3dd57980aa2de7b02d88b9c5a2c8 # v1.36.0
         with:
           fail_level: any
           reporter: github-pr-annotations
