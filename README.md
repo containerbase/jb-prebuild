@@ -1,4 +1,4 @@
-![build](https://github.com/containerbase/jb-prebuild/actions/workflows/build.yml/badge.svg)
+![build](https://github.com/containerbase/jb-prebuild/actions/workflows/build-push.yml/badge.svg?branch=main)
 ![GitHub release](https://img.shields.io/github/v/release/containerbase/jb-prebuild)
 ![GitHub](https://img.shields.io/github/license/containerbase/jb-prebuild)
 
