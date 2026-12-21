@@ -8,4 +8,4 @@ FROM scratch
 
 
 # renovate: datasource=github-releases depName=jsonnet-bundler/jsonnet-bundler
-ENV JB_VERSION=0.6.0
+ENV JB_VERSION=0.6.1
